@@ -1,10 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>hediyo</title><meta name="robots" content="noindex">
+    <title>hediyo</title>
+    <meta name="description" content="İstediğin her şey tek listede, sürpriz bozulmadan." />
+    <meta name="theme-color" content="#2653E6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="hediyo" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="hediyo" />
+    <meta property="og:description" content="İstediğin her şey tek listede, sürpriz bozulmadan." />
+    <meta property="og:image" content="https://hediyo.tr/paylasim.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="hediyo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var p = location.pathname.match(/^\/(liste|u|etkinlik|davet)\/?$/);
+        var s = new URLSearchParams(location.search).get('s');
+        if (p && s && /^[\w-][\w.-]*$/.test(s)) history.replaceState(null, '', '/' + p[1] + '/' + s);
+      })();
+    </script>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
@@ -27,9 +47,9 @@
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <noscript> hediyo’yu açmak için tarayıcında JavaScript açık olmalı. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-bb26f17abeb48730e730211a8a3dcde7.js" defer></script><script src="/_expo/static/js/web/entry-753a70ee470df4e4d838fc3fef998d35.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-26f7a29b7627f0a3175531dd61a6f48b.js" defer></script><script src="/_expo/static/js/web/entry-661af4184768a72d8665714a848f6818.js" defer></script>
 </body>
 </html>

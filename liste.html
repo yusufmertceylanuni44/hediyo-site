@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>hediyo</title>
+    <meta name="description" content="Listeyi aç, hediyeni seç. Sürpriz bozulmaz, aynı hediye iki kez alınmaz." />
+    <meta name="theme-color" content="#2653E6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="hediyo" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="hediyo’da bir istek listesi" />
+    <meta property="og:description" content="Listeyi aç, hediyeni seç. Sürpriz bozulmaz, aynı hediye iki kez alınmaz." />
+    <meta property="og:image" content="https://hediyo.tr/paylasim.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="hediyo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var p = location.pathname.match(/^\/(liste|u|etkinlik|davet)\/?$/);
+        var s = new URLSearchParams(location.search).get('s');
+        if (p && s && /^[\w-][\w.-]*$/.test(s)) history.replaceState(null, '', '/' + p[1] + '/' + s);
+      })();
+    </script>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> hediyo’yu açmak için tarayıcında JavaScript açık olmalı. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-26f7a29b7627f0a3175531dd61a6f48b.js" defer></script><script src="/_expo/static/js/web/entry-661af4184768a72d8665714a848f6818.js" defer></script>
+</body>
+</html>
