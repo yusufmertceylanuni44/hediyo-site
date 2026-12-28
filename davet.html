@@ -20,7 +20,7 @@
     <meta name="robots" content="noindex" />
     <script>
       (function () {
-        var p = location.pathname.match(/^\/(liste|u|etkinlik|davet)\/?$/);
+        var p = location.pathname.match(/^\/(liste|u|etkinlik|davet|fikir)\/?$/);
         var s = new URLSearchParams(location.search).get('s');
         if (p && s && /^[\w-][\w.-]*$/.test(s)) history.replaceState(null, '', '/' + p[1] + '/' + s);
       })();
@@ -50,6 +50,6 @@
     <noscript> hediyo’yu açmak için tarayıcında JavaScript açık olmalı. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-26f7a29b7627f0a3175531dd61a6f48b.js" defer></script><script src="/_expo/static/js/web/entry-661af4184768a72d8665714a848f6818.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-762a4c42dba09a332f38ec6be6692f2a.js" defer></script><script src="/_expo/static/js/web/entry-36241d35da6c518a7ac5f772f2b2435e.js" defer></script>
 </body>
 </html>
